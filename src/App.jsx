@@ -47,23 +47,7 @@ function App() {
       </p>
 
       <p className="description">
-        We encourage dancers of all levels to join us, and beginners are especially welcome! This is a great opportunity to learn both roles, make friends, and perform in a supportive and friendly environment.
-      </p>
-
-      <h2>Open Practices</h2>
-      <br/>
-      <p className="description">
-        Interested in joinging the Double Troubles? Wanna work on both roles?<br />
-        Come to our upcoming open practices!<br />
-        You'll get to work on leading, following, and switching<br />
-        in a supportive environment, meet the team, and have fun dancing!<br />
-      </p>
-      <h3>Details</h3>
-      <p className="description">
-        Dates: Wednesdays, September 23rd and 30th<br />
-        Time: 7:30 PM - 9:30 PM<br />
-        Location for Sept 23rd: Pearl Studios, 500 8th Ave, Room 315<br />
-        Location for Sept 30th: Pearl Studios, 500 8th Ave, Room 406<br />
+        We do workshops, team practices, and performances throughout the year.
       </p>
 
       <h2>Join the Double Troubles!</h2>
