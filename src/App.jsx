@@ -52,7 +52,7 @@ function App() {
 
       <h2>Join the Double Troubles!</h2>
       <p className="description">
-        If you're interested in joining the Double Troubles, please fill out the form below and we'll get back to you with more information!
+        If you're interested in joining the Double Troubles, or want to hear about future events, please fill out the form below and we'll get back to you with more information!
       </p>
       <form className="form-card" onSubmit={handleSubmit}>
         <div className="form-group">
